@@ -8,6 +8,9 @@
     <a th:href="@{/artists/{id}/edit(id=${artist.id})}">Modifier</a> |
     <a th:href="@{/artists}">Retour à l'index</a>
   </nav>
+    <form th:action="@{/artists/{id}(id=${artist.id})}" th:method="delete">
+    <button type="submit">Supprimer</button>
+  </form>
 </div>
 </body>
 </html>

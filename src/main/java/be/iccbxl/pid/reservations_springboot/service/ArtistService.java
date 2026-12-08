@@ -30,6 +30,7 @@ public class ArtistService {
     public void addArtist(Artist artist) {
         artistRepository.save(artist);
     }
+    
 
     public void updateArtist(long id, Artist artist) {
         artistRepository.save(artist);
